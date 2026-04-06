@@ -1,0 +1,137 @@
+rt 50
+cp
+gd -90
+av 15
+gd 90
+av 5
+gd 90
+av 5
+gd 22.5
+av 11
+pv
+sp
+rt 5
+gd -90
+av 13
+cp
+av 15
+gd 90
+av 5
+gd 90
+av 5
+gd 22.5
+av 11
+pv
+sp
+gd -90
+av 2
+pv
+av 8
+cp
+av 20
+gd -90
+av 8
+gd -90
+av 23
+gd 90
+sp
+av 5
+gd 90
+cp
+av 30
+gd 90
+REPITE 4 AV 5 GD 90
+sleep 4
+av 18
+gd 90
+av 26
+av -46
+gd 90
+repite 11 av 2 gd 8
+sleep 11
+pv
+av 10
+gd 105
+av -8
+av 20
+gd -30
+av 20
+gd -150
+av 10
+gd 50
+av -2
+av 13
+gd -100
+av 8
+gd 70
+av -3
+av 10
+gd -110
+av 8
+gd -90
+av 4
+av -4
+gd 90
+av 4
+gd -90
+av 8
+av -8
+gd 90
+av -3
+gd 60
+av 10
+pv
+sp
+gd 90
+av 30
+gd -90
+av -3
+cp
+av -10
+gd 135
+av -5
+av 10
+gd -45
+av -10
+av 6
+gd 90
+repite 5 gd 13 av 2.3
+sleep 5
+pv
+av -5
+gd -25
+av 5
+av -3
+gd -90
+av 3
+gd -70
+av 10
+gd 45
+av 3
+gd 90
+av 3
+gd 65
+av 10
+gd -45
+av 3
+gd 70
+av 2
+av -5
+gd -90
+repite 5 av 2 gd 3
+sleep 4
+gd 90
+av 3
+av -3
+gd -25
+av -5
+pv
+av -18
+gd 90
+av 4
+gd -90
+av 15
+sp
+gd -90
+av 30
+
